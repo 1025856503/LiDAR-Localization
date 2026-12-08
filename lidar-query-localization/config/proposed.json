@@ -1,0 +1,16 @@
+{
+  "SNAIL_QUERY_POLICY": "local",
+  "SNAIL_QUERY_LAYOUT": "sector",
+  "SNAIL_GNSS_RETURN": "1",
+  "SNAIL_QUERY_COUNT": "128",
+  "SNAIL_PROBE_COUNT": "64",
+  "SNAIL_JOINT_RISK": "1",
+  "B_POLICY": "adaptive",
+  "C_RADAR": "ars",
+  "C_STRESS": "normal",
+  "B_BUSY_MS": "0.1602",
+  "B_EXPECT_MS": "0.16360000000000002",
+  "B_RATE": "0.17357547008661373",
+  "B_SUPPORT": "7.972927801653296"
+}
+

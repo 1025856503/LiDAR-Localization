@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite the project and the SNAIL Radar dataset."
+title: "LiDAR Query Localization"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Guangheng
+  - family-names: Guo
+    given-names: Ge
+  - family-names: Wang
+    given-names: Yongchuan
+  - family-names: Song
+    given-names: Meiyi
+  - family-names: Liu
+    given-names: Jiageng
+abstract: "C++ implementation of uncertainty-guided LiDAR point selection, adaptive map queries, and GRU-weighted multisensor vehicle localization."
+
